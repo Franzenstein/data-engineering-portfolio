@@ -1,0 +1,5 @@
+-- pgexercises.com: Joins and Subqueries 
+-- Completed: 2026-12-
+
+-- Produce a list of all members who have used a tennis court
+-- How can you produce a list of all members who have used a tennis court? Include in your output the name of the court, and the name of the member formatted as a single column. Ensure no duplicate data, and order by the member name followed by the facility name.
